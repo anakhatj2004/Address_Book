@@ -1,0 +1,12 @@
+Name,Phone,Email
+Alice Smith,9876543210,alice@gmail.com
+Aron Mathew,8765432109,aron@gmail.com
+Bob Johnson,7654321098,bob@gmail.com
+Carol White,9543216780,carol@gmail.com
+David Brown,8432109876,david@gmail.com
+Eve Davis,7321098765,eve@gmail.com
+Frank Miller,6210987654,frank@gmail.com
+Grace Wilson,7109876543,grace@gmail.com
+Hannah Clark,8098765432,hannah@gmail.com
+John Doe,9987654321,john@gmail.com
+anakha ,1234567890,anakha@gmail.com
